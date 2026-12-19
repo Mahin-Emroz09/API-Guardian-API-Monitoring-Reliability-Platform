@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API Guardian</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">Reliability platform</p>
+        <h1>API Guardian</h1>
+      </div>
+      <button id="refresh">Refresh</button>
+    </header>
+    <section class="metrics">
+      <article><span>Targets</span><strong id="target-count">-</strong></article>
+      <article><span>Healthy</span><strong id="healthy-count">-</strong></article>
+      <article><span>Unhealthy</span><strong id="unhealthy-count">-</strong></article>
+      <article><span>Availability</span><strong id="availability">-</strong></article>
+    </section>
+    <section>
+      <h2>Endpoints</h2>
+      <div id="targets" class="targets"></div>
+    </section>
+    <section>
+      <h2>Recent alerts</h2>
+      <div id="alerts" class="alerts"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

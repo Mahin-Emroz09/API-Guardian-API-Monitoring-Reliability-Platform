@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGuardian", "src\ApiGuardian\ApiGuardian.csproj", "{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGuardian.Tests", "tests\ApiGuardian.Tests\ApiGuardian.Tests.csproj", "{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1002}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1F1A8C8-3A0E-4E48-9A1D-4D0B8D0F1002}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
